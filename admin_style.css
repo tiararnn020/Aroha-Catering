@@ -1,0 +1,148 @@
+/* admin_style.css - Global Style untuk Admin Panel */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary: #7A2021;
+    --primary-dark: #5a1819;
+    --secondary: #C47A42;
+    --accent: #F9E6B3;
+    --border: #C99C8A;
+    --bg-light: #fef5e7;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Button Maroon */
+.btn-maroon {
+    background: linear-gradient(135deg, #7A2021, #5a1819);
+    color: white;
+    border: none;
+}
+
+.btn-maroon:hover {
+    background: linear-gradient(135deg, #5a1819, #7A2021);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(122, 32, 33, 0.3);
+}
+
+/* Button Gold */
+.btn-gold {
+    background: linear-gradient(135deg, #C47A42, #F9E6B3);
+    color: #7A2021;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-gold:hover {
+    background: linear-gradient(135deg, #F9E6B3, #C47A42);
+    transform: translateY(-2px);
+}
+
+/* Card dengan border maroon */
+.card-maroon {
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.card-maroon:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(122, 32, 33, 0.15);
+    border-color: var(--primary);
+}
+
+/* Badge maroon */
+.badge-maroon {
+    background: var(--primary);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-gold {
+    background: var(--accent);
+    color: var(--primary);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Text colors */
+.text-maroon {
+    color: var(--primary) !important;
+}
+
+.text-gold {
+    color: var(--secondary) !important;
+}
+
+/* Background colors */
+.bg-maroon {
+    background: var(--primary) !important;
+}
+
+.bg-gold-light {
+    background: var(--accent) !important;
+}
+
+.bg-maroon-gradient {
+    background: linear-gradient(135deg, #7A2021, #5a1819) !important;
+}
+
+/* Stats Card */
+.stats-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    border-left: 4px solid var(--primary);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.stats-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(122, 32, 33, 0.15);
+}
+
+/* Table header maroon */
+.table-maroon thead {
+    background: var(--primary);
+    color: white;
+}
+
+.table-maroon tbody tr:hover {
+    background: var(--bg-light);
+}
+
+/* Alert maroon */
+.alert-maroon {
+    background: var(--bg-light);
+    border-left: 4px solid var(--primary);
+    color: var(--primary);
+}
+
+/* Form focus maroon */
+input:focus, textarea:focus, select:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 0.2rem rgba(122, 32, 33, 0.25) !important;
+}
+
+/* Pagination maroon */
+.pagination .page-item.active .page-link {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+.pagination .page-link {
+    color: var(--primary);
+}
+
+.pagination .page-link:hover {
+    background: var(--accent);
+    color: var(--primary);
+}
